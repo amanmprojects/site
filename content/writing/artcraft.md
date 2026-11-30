@@ -8,7 +8,7 @@ About a month ago, I wanted to edit a few PDFs
 
 Anybody that has tried to edit a PDF knows how frustrating it is.
 
-I decided to try out this seemingly "vibe-coded" piece of software by Artcraft AI called PdfCraft.
+I decided to try out this seemingly "vibe-coded" piece of open-source software by Artcraft AI called PdfCraft.
 
 You might've heard about it in some form or other.
 
@@ -40,7 +40,7 @@ If you can give them a number to hill climb on, and you set the environment righ
 
 And this is the WORST it will ever be.
 
-Another example that comes to mind when thinking of this paradigm is the recent port of GTA 6 xbox build to run on Windows & MacOS.
+Another example that comes to mind when thinking of this paradigm is the recent port of GTA 6 xbox build to run on Windows & MacOS (I am not putting a link to that here lol).
 
 Could not have been close to economically viable or even possible to do without the use of incredibly persistent agents.
 
@@ -51,5 +51,9 @@ And I am excited for what's coming.
 Btw I am also a contributor to many of ArtCraft's projects like PdfCraft & WordCraft.
 
 You can check my contributions at [Contributions](https://github.com/storytold/pdfcraft/pulls?q=is%3Apr++author%3Aamanmprojects)
+
+You should checkout out their software, I am sure you will find a good alternative for whatever you wanted to use.
+
+https://getartcraft.com/
 
 ---
