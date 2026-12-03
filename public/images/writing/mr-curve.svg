@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Hand-drawn sketch of my MR curve: flat at first, then going up">
+  <rect width="600" height="260" rx="8" fill="#fbfaf6"/>
+  <g fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- y axis with arrowhead -->
+    <path d="M60 222 C59 170, 61 110, 60 40"/>
+    <path d="M48 56 L60 36 L72 55 Z" fill="#1f2328"/>
+    <!-- x axis with arrowhead -->
+    <path d="M52 220 C200 222, 380 219, 548 221"/>
+    <path d="M532 209 L556 221 L532 232 Z" fill="#1f2328"/>
+    <!-- the MR curve: flat, then going up -->
+    <path d="M64 212 C120 212, 170 211, 215 207 C300 196, 400 160, 520 112" stroke-width="2"/>
+  </g>
+</svg>
