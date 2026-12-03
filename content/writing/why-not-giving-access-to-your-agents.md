@@ -1,7 +1,7 @@
 ---
 title: "Why not giving access to your agents is a losing game."
 date: "2026-12-04"
-excerpt: "That day I realized that there was virtually no limit to what your agent could do. It is only really your decision whether to trust it."
+excerpt: "Give your access to your agents"
 ---
 
 I started my internship at Dialphone around Oct 23.
