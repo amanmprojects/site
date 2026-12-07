@@ -38,7 +38,7 @@ Never had my lips felt an experience so good, I forgot how to speak without the 
 
 It was like drinking out of a lake from the Garden of Eden.
 
-It is genuinly hard for me to describe how heavonly the experience was.
+It is genuinly hard for me to describe how heavenly the experience was.
 
 I don't have enough words to describe it.
 
@@ -46,7 +46,7 @@ I dont think I am forgetting that sensation anytime soon in my lifetime.
 
 You grow up in a society where it feels like sex is that embarassing thing which all people do (it still is a bad thing somehow?) but nobody wants to talk about.
 
-I fell so much joy giving her what felt like the time of her life.
+I felt so much joy giving her what felt like the time of her life.
 
 She really kept coming back for it.
 Even though at some point I did tell her that we might get caught, or that it was not right for us to use so much of our attention on this...
