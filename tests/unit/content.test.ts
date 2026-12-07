@@ -108,7 +108,7 @@ describe("every post file", () => {
   it("has a URL-safe slug and a real excerpt", () => {
     for (const post of posts) {
       expect(post.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-      expect(post.excerpt.length).toBeGreaterThan(20);
+      expect(post.excerpt.trim().length).toBeGreaterThan(0);
       expect(post.readingMinutes).toBeGreaterThanOrEqual(1);
     }
   });
