@@ -53,13 +53,13 @@ I believe In-Context learning (ICL) is true continual learning.
 
 I don't think anyone should (would) disagree with me.
 
-ICL is true in-context learning.
+ICL is the truest form of Continual learning (imo).
 
 Yay! We've solved continoul learning about 5 years ago.
 
 I wonder why Aman decided to write an essay on it after 5 years?
 
-We "Quadratic Attention!" Boo!
+Well "Quadratic Attention!" Boo!
 
 Yes, Attention is quadratic.
 
