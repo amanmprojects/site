@@ -1,6 +1,6 @@
 ---
 title: "Why having a relationship at this point in my life is not optimal"
-date: 13-12-2026
+date: "2026-12-13"
 excerpt: "something I love"
 ---
 Over the course of my life I have liked, (and even loved) many girls.
